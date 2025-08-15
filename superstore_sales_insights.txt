@@ -1,0 +1,9 @@
+Superstore Sales – Insights
+
+1. West Region leads in performance – The West region consistently recorded the highest total sales across all months, driven mainly by strong performance in Technology products.
+
+2. Technology category dominates – Technology had the highest share of sales compared to Furniture and Office Supplies, accounting for over 40% of total revenue.
+
+3. Q4 peak in sales – Sales surged in November and December, suggesting strong seasonal demand during the holiday period.
+
+4. Profit margin variation – Although Technology generated high sales, Office Supplies achieved the highest profit margin, indicating better profitability despite lower volume.
